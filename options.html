@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: sans-serif; margin: 16px; }
+    label { display: block; margin-top: 12px; }
+    textarea { width: 100%; height: 60px; }
+  </style>
+</head>
+<body>
+  <h2>Translation Aid Options</h2>
+  <label>
+    OpenAI API key:
+    <textarea id="apiKey" placeholder="sk-…"></textarea>
+  </label>
+  <label>
+    <input type="checkbox" id="toggleExplanation" /> Include explanation with translation
+  </label>
+  <button id="save">Save</button>
+  <p id="status"></p>
+  <script src="options.js"></script>
+</body>
+</html>
